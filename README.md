@@ -311,29 +311,11 @@ HAF-Net/
 │   ├── Tomato_Pest/
 │   └── CottonPest-BD/
 │
-├── models/
-│   ├── backbone.py
-│   ├── amfa.py
-│   ├── region_discovery.py
-│   ├── region_graph.py
-│   ├── router_experts.py
-│   ├── quality_gate.py
-│   └── hafnet.py
-│
-├── experiments/
-│   ├── dataset_evaluation/
-│   ├── cross_dataset/
-│   └── ablation/
-│
 ├── results/
 │   ├── dataset_results/
 │   ├── cross_dataset_results/
 │   └── ablation_results/
 │
-├── requirements.txt
-├── train.py
-├── evaluate.py
-├── ablation.py
 └── README.md
 ```
 
@@ -360,31 +342,12 @@ For fair comparisons, all models should use consistent data splits and evaluatio
 
 ## 📄 Research Paper
 
-**HAF-Net: Hierarchical Adaptive Evidence Fusion Network for Agricultural Insect Recognition**
+**Hierarchical Adaptive Evidence Fusion With Multi-Scale Region-Graph Reasoning for Robust Agricultural Insect Recognition**
 
 Publication target: IEEE Transactions on AgriFood Electronics.
 
-*Add the final publication DOI, manuscript link, or preprint URL when available.*
-
 ---
 
-## 📖 Citation
-
-If you use this work in your research, please cite the corresponding paper once the publication details are available.
-
-```bibtex
-@article{hasan2026hafnet,
-  title={HAF-Net: Hierarchical Adaptive Evidence Fusion Network for Agricultural Insect Recognition},
-  author={Hasan, MD and others},
-  journal={IEEE Transactions on AgriFood Electronics},
-  year={2026},
-  note={Manuscript}
-}
-```
-
-*Replace the author list, journal information, and year with the final bibliographic details before using this citation.*
-
----
 
 ## ⚖️ License
 
