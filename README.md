@@ -30,11 +30,7 @@
 
 ## ✨ Overview
 
-Agricultural insect recognition is an important computer vision task for monitoring crop pests and supporting intelligent agricultural systems. However, recognizing insects in complex agricultural environments can be challenging because of variations in appearance, scale, background, and visual characteristics.
-
-**HAF-Net (Hierarchical Adaptive Evidence Fusion Network)** is a deep learning framework designed for agricultural insect recognition. It combines hierarchical feature representation, adaptive feature processing, region-level reasoning, and evidence fusion to learn complementary visual information.
-
-The proposed framework is evaluated using five agricultural insect datasets. The experimental study includes independent dataset-specific evaluation, ten-fold performance analysis, component-wise ablation experiments, and cross-dataset evaluation.
+Agricultural insect recognition is an important computer vision task for monitoring crop pests and supporting intelligent agricultural systems. However, recognizing insects in complex agricultural environments can be challenging because of variations in appearance, scale, background, and visual characteristics. **HAF-Net (Hierarchical Adaptive Evidence Fusion Network)** is a deep learning framework designed for agricultural insect recognition. It combines hierarchical feature representation, adaptive feature processing, region-level reasoning, and evidence fusion to learn complementary visual information. The proposed framework is evaluated using five agricultural insect datasets. The experimental study includes independent dataset-specific evaluation, ten-fold performance analysis, component-wise ablation experiments, and cross-dataset evaluation.
 
 ### 🔑 Key Features
 
@@ -109,11 +105,13 @@ Each dataset is treated as a separate experimental benchmark with its own datase
 The experimental protocol includes:
 
 - Dataset-specific training and testing.
-- Ten-fold performance evaluation.
+- Run ten time for performance evaluation.
 - Comparison with baseline deep learning models.
 - Evaluation using multiple classification metrics.
-- Statistical analysis of fold-wise results.
+- Statistical analysis of with 95% confidence intervals results.
 - Component-wise ablation experiments.
+- Cross dataset evaluation.
+- Statistical significance analysis.
 
 > **Dataset availability:** Please consult the original dataset providers for access conditions, licensing, and usage requirements. Dataset redistribution is subject to their respective licenses.
 
@@ -133,20 +131,8 @@ Ten-fold evaluation is used to examine performance variation across different da
 
 ### 3. Cross-dataset Evaluation
 
-Cross-dataset experiments investigate whether a model trained on a source dataset can recognize images from an independent target dataset.
-
-The evaluation follows a source-to-target protocol:
-
-```mermaid
-flowchart LR
-    A["Source Dataset"] --> B["Train HAF-Net"]
-    B --> C["Trained Model"]
-    C --> D["Independent Target Dataset"]
-    D --> E["Evaluate Without Retraining"]
-    E --> F["Cross-dataset Performance"]
-```
-
-The target dataset is evaluated without retraining or fine-tuning the source-trained model.
+Cross-dataset experiments investigate on the first dataset that we have create from insect classification datasetv2 by taking 4 class  which is similar to the other 4 dataset classes.
+For the cross dataset evaluation we use the same approach that we used for individual dataset.
 
 ### 4. Performance Metrics
 
